@@ -61,4 +61,29 @@ The program that almost made me gave up was my E-Wallet Program because it was a
 ### Topic 2: Control Structures
 - **What I learned:** I learned about using looping statements like for, while, and do-while loops and the control structures such as the if-else statement and the switch statement.
 - **What was hard, and what helped:** E-Wallet Program. What helped was the while loop and a bunch of if-else statements.
-- **My best program here:** [TuronTracker.java](url)
+- **My best program here:** [TuronTracker.java](https://github.com/ddggarcia-rgb/foop-portfolio/blob/da13dbcf73670950657d13d8e89825e9702581a5/Garcia/02-Control-Structures/Turon%20Sales%20Tracker/TuronTracker.java)
+
+### Topic 3: Methods and Array
+- **What I learned:** I learned about being able to use methods and arrays into loops and such
+- **What was hard, and what helped:** Grade Classification program. It wasn't really that hard to do but its the hardest out of the two (the other one from topic 3 is the Hands-On Activity) but what helped was using the square brackets.
+- **My best program here:** [GradeClassification.java](https://github.com/ddggarcia-rgb/foop-portfolio/blob/da13dbcf73670950657d13d8e89825e9702581a5/Garcia/03-Methods-and-Array/Grade%20Classificiation/GradeClassification.java)
+
+### Topic 4: Classes and Objects
+- **What I learned**: I learned about making multiple classes and connecting them together in Java.
+- **What was hard, and what helped:** School Coop Item program. What helped was using constructors and encapsulation.
+- **My best program here:** [School Coop Item](https://github.com/ddggarcia-rgb/foop-portfolio/tree/da13dbcf73670950657d13d8e89825e9702581a5/Garcia/04-Classes-and-Object/School%20Coop%20Item)
+
+### Topic 5: Inheritance
+- **What I learned:** I learned about making multiple subclasses and connecting them to one superclass file in Java.
+- **What was hard, and what helped:** School Coop Item (Inheritance). What helped was using the extends statement to make the subclass inherit the superclass.
+- **My best program here:** [School Coop Item (Inheritance)](https://github.com/ddggarcia-rgb/foop-portfolio/tree/da13dbcf73670950657d13d8e89825e9702581a5/Garcia/05-Inheritance/School%20Coop%20Item%20(Inheritance))
+
+---
+
+## Final Reflection
+
+### Did Pre-CS help me choose my college course?
+Pre-CS (Pre-Computer Studies) did actually help me choose my college course to take the Computer Science course because I eventually found programming fun to do even if I barely had any experience at all. Even though some parts of Java was hard and complex to understand, I managed to figure out how it works and how would I use it and to make my program better. Therefore, Pre-CS helped me choose what my course will be in college.
+
+### My advice to an incoming Grade-11 Pre-CS learner
+Make sure to read every material in Hurtado.
