@@ -56,4 +56,4 @@ The program that almost made me gave up was my E-Wallet Program because it was a
 ### Topic 1: Java Basics
 - **What I learned:** I learned about the basics of Java and the scanner input
 - **What was hard, and what helped:** Samal Day Trip Budget, what helped was the %-14s, %12s, and the %12.2f
-- **My best program here:** [BMI.java](01-Java-Basics)
+- **My best program here:** (01-Java-Basics)[BMI.java]
