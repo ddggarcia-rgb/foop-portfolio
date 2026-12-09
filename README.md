@@ -12,14 +12,14 @@
 
 # About Me
 
-Hi! I'm Dre. I am a person whos currently in Ateneo de Davao Senior High School. I hope to take the Computer Science course in college.
+Hi! I'm Dre. I am a person whos currently studying in Ateneo de Davao Senior High School. I hope to take the Computer Science course in college.
 
 ---
 
 ## Contents
 
 - [My Programs](#my-programs)
-- [My Journey in Pre-CS](#my-journey-in-pre-cs)
+- [My Journey in Pre-CS (Computer Studies)](#my-journey-in-pre-cs)
 - [What I Learned in Each Topic](#what-i-learned-in-each-topic)
 - [Final Reflection](#final-reflection)
 
@@ -55,5 +55,10 @@ The program that almost made me gave up was my E-Wallet Program because it was a
 
 ### Topic 1: Java Basics
 - **What I learned:** I learned about the basics of Java and the scanner input
-- **What was hard, and what helped:** Samal Day Trip Budget, what helped was the %-14s, %12s, and the %12.2f
-- **My best program here:** 
+- **What was hard, and what helped:** Samal Day Trip Budget Program. What helped was the %-14s, %12s, and the %12.2f
+- **My best program here:** [BMI.java](https://github.com/ddggarcia-rgb/foop-portfolio/blob/a7100f247f23f020b38ac12b19c4b180a40cf6c4/Garcia/01-Java-Basics/BMI%20Check%20(Easy)/BMI.java)
+
+### Topic 2: Control Structures
+- **What I learned:** I learned about using looping statements like for, while, and do-while loops and the control structures such as the if-else statement and the switch statement.
+- **What was hard, and what helped:** E-Wallet Program. What helped was the while loop and a bunch of if-else statements.
+- **My best program here:** [TuronTracker.java](url)
